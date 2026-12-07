@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Predictive CBAM Estimator for MSMEs — Phase-II MVP
 
 A Streamlit tool that converts an MSME's electricity/fuel bills into an
@@ -153,3 +154,6 @@ exactly the kind of judgment a real RegTech build requires.
 - Wire in a live EU-ETS/CBAM price feed instead of the manually-updated
   constant.
 - User-acceptance testing with real MSME utility bill data.
+=======
+# CBAM_predict
+>>>>>>> 7dc6f89885c88280a7dc063c409f7ca673e5cf51
